@@ -7,6 +7,8 @@ keep_vars = true
 [[kv_namespaces]]
 binding = "KV"
 id = "0d3301ddf5dc477b8dc0a5c9c10f2039"
+# deploy
+
 
 
 
